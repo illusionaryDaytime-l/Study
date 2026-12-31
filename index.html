@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>AI 学习手册 · 学习路线</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23596bf1'/%3E%3Cpath d='M6 8v15l9 2V10zm20 0v15l-9 2V10z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>try { document.documentElement.dataset.theme=localStorage.getItem('handbook.theme')==='light'?'light':'dark' } catch {}</script>
+<script defer src="catalog.js"></script>
+<script defer src="code-index.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到学习内容</a>
+<aside id="sidebar" aria-label="学习导航">
+  <div class="brand">
+    <a href="#path" aria-label="AI 学习手册首页">
+      <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <defs><linearGradient id="cover" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#448cff"/><stop offset="1" stop-color="#8856ed"/></linearGradient></defs>
+        <rect x="1" y="1" width="34" height="34" rx="10" fill="url(#cover)"/>
+        <path d="M7 9.5Q12 9 17 12v15q-5-3-10-2.5zM29 9.5Q24 9 19 12v15q5-3 10-2.5z" fill="#fff"/>
+        <path d="m14 15-3 2.5 3 2.5m8-5 3 2.5-3 2.5" stroke="#586dee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>AI 学习手册</span>
+    </a>
+    <button class="icon-btn mobile" data-act="sidebar" aria-label="关闭导航" data-icon="x"></button>
+  </div>
+  <nav id="nav"></nav>
+  <div id="local"></div>
+</aside>
+<div id="shade" data-act="sidebar" hidden></div>
+<div id="page">
+  <header>
+    <button class="icon-btn" data-act="sidebar" aria-label="切换侧栏" id="toggle" aria-controls="sidebar" data-icon="panel"></button>
+    <div id="crumb"></div>
+    <button id="find" data-act="find" aria-label="搜索知识点、课程、源码"><span data-icon="search"></span><span class="search-label">搜索知识点、课程、源码</span><kbd>⌘ K</kbd></button>
+    <button class="icon-btn" id="theme" data-act="theme" aria-label="切换配色"></button>
+  </header>
+  <main id="content" tabindex="-1">
+    <noscript>请在浏览器中启用 JavaScript 后打开手册。</noscript>
+  </main>
+</div>
+<dialog id="search" aria-label="搜索学习手册">
+  <div class="query"><span data-icon="search"></span><input id="query" type="search" placeholder="搜知识点、书名、函数或岗位编号" aria-label="关键词" autocomplete="off"><button class="icon-btn" data-act="close" aria-label="关闭搜索" data-icon="x"></button></div>
+  <div id="results"></div>
+</dialog>
+<dialog id="settings" aria-label="学习记录"></dialog>
+<div id="notice" role="status"></div>
+</body>
+</html>
